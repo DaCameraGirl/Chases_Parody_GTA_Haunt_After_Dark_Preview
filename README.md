@@ -25,6 +25,8 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c1120,100:0c1120&height=4&section=header" alt="" />
 </p>
 
+> **This repo is the playable preview of the After Dark Edition**, deployed separately so the [original game](https://dacameragirl.github.io/Chases_Parody_GTA_Haunt/) stays untouched. Play the preview at https://dacameragirl.github.io/Chases_Parody_GTA_Haunt_After_Dark_Preview/ .
+
 ## The Vibe
 
 This is the loud, stylized, Halloween-parody version of the game: low-poly, dramatic, funny, weird, and built to move fast in a browser.
@@ -60,13 +62,10 @@ Additional edition controls: `P` enters photo mode, `C` saves a screenshot, and 
 - `Shops and pickups` support faster replay loops.
 - `Parked cars` are all driveable, hop in for a faster, GTA-style getaway.
 
-## Language Bar
+## Built With
 
-```text
-HTML        [##############------]  58%
-JavaScript  [############--------]  31%
-CSS         [#####---------------]  11%
-```
+- One main `index.html` with inline JavaScript and CSS, using Three.js. No build step.
+- The After Dark Edition adds `after-dark.js` and Python QA tools under `tools/` and `qa/`.
 
 ## Controls
 
@@ -111,6 +110,10 @@ This branch is the parody browser game on purpose. It is not the branch for true
 ```text
 Chases_Halloween_Heat_Realism
 ```
+
+## Status and license
+
+This is the playable After Dark preview, still in development. Measured test results and remaining work are in [AFTER_DARK_HANDOFF.md](AFTER_DARK_HANDOFF.md). Third-party asset licenses are listed in [assets/THIRD_PARTY_LICENSES.md](assets/THIRD_PARTY_LICENSES.md). This repository has no LICENSE file for its own code, so no license is granted. A family fan project by Angela (DaCameraGirl), built with AI coding assistants.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:120914,50:4d1025,100:b33b47" alt="Footer" />
